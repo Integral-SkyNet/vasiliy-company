@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vasiliy Company — студия детейлинга</title>
+  <meta name="description" content="Премиальная студия детейлинга: мойка, полировка, тонировка, химчистка. Онлайн-запись, удобное расположение, современное оборудование." />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            neon: {
+              blue: '#3b82f6',
+              orange: '#f97316'
+            },
+            graphite: '#050816'
+          },
+          boxShadow: {
+            'neon-blue': '0 0 25px rgba(59,130,246,0.6)',
+            'neon-orange': '0 0 25px rgba(249,115,22,0.6)'
+          },
+          backgroundImage: {
+            'hero-car': "url('https://images.pexels.com/photos/1545743/pexels-photo-1545743.jpeg?auto=compress&cs=tinysrgb&w=1600')"
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    .backdrop-blur-strong {
+      backdrop-filter: blur(18px);
+    }
+  </style>
+</head>
+<body class="bg-graphite text-slate-100 antialiased">
+  <!-- Gradient background -->
+  <div class="pointer-events-none fixed inset-0 -z-10 bg-gradient-to-br from-slate-900 via-black to-slate-950"></div>
+  <div class="pointer-events-none fixed inset-0 -z-10 opacity-40" style="background: radial-gradient(circle at 0% 0%, rgba(59,130,246,0.25), transparent 55%), radial-gradient(circle at 100% 100%, rgba(249,115,22,0.25), transparent 55%);"></div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-30 border-b border-white/5 bg-black/60 backdrop-blur-strong">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
+      <!-- Logo -->
+      <a href="#top" class="flex items-center gap-3">
+        <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-neon-blue to-neon-orange shadow-neon-blue">
+          <span class="text-lg font-black tracking-tight text-white">ND</span>
+        </div>
+        <div class="leading-tight">
+          <div class="text-sm font-semibold uppercase tracking-[0.18em] text-slate-300">Vasiliy Company</div>
+          <div class="text-xs text-slate-500">студия детейлинга</div>
+        </div>
+      </a>
+
+      <!-- Contacts & CTA -->
+      <div class="flex items-center gap-6">
+        <div class="hidden text-right text-xs sm:block">
+          <a href="tel:+79991234567" class="block text-sm font-semibold text-slate-50 hover:text-neon-blue transition">+7 (999) 123‑45‑67</a>
+          <span class="text-[11px] text-slate-400">Ежедневно 10:00–21:00</span>
+        </div>
+        <button onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'});" class="rounded-full bg-neon-blue px-5 py-2 text-sm font-semibold text-white shadow-neon-blue transition hover:bg-neon-blue/90 hover:shadow-neon-orange">
+          Записаться
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="relative overflow-hidden">
+      <!-- Car image background -->
+      <div class="absolute inset-0 -z-10 bg-hero-car bg-cover bg-center opacity-40"></div>
+      <div class="absolute inset-0 -z-10 bg-gradient-to-r from-black via-black/85 to-black/90"></div>
+
+      <div class="mx-auto flex max-w-6xl flex-col gap-10 px-4 py-16 sm:px-6 sm:py-20 lg:flex-row lg:items-center lg:py-24">
+        <div class="relative max-w-xl space-y-8">
+          <div class="inline-flex items-center gap-2 rounded-full border border-neon-blue/40 bg-black/50 px-3 py-1 text-[11px] font-medium uppercase tracking-[0.18em] text-slate-300 shadow-neon-blue/40">
+            <span class="h-1.5 w-1.5 rounded-full bg-neon-blue"></span>
+            Детейлинг премиум-класса
+          </div>
+
+          <h1 class="text-4xl font-black tracking-tight text-white sm:text-5xl lg:text-6xl">
+            Верни блеск <span class="text-neon-blue">своему авто</span> уже сегодня
+          </h1>
+
+          <p class="max-w-md text-sm text-slate-300 sm:text-base">
+            Профессиональная мойка, полировка, тонировка и химчистка с вниманием к каждой детали. Работаем с кузовом, салоном и стеклами так, как будто это наш собственный автомобиль.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4">
+            <button onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'});" class="flex items-center gap-2 rounded-full bg-neon-blue px-6 py-3 text-sm font-semibold text-white shadow-neon-blue transition hover:bg-neon-blue/90 hover:shadow-neon-orange">
+              Записаться онлайн
+              <span class="text-lg">→</span>
+            </button>
+            <a href="#services" class="text-sm font-medium text-slate-200 underline-offset-4 hover:text-neon-blue hover:underline">
+              Смотреть услуги
+            </a>
+          </div>
+
+          <div class="mt-4 flex flex-wrap gap-6 text-xs text-slate-300">
+            <div class="flex items-center gap-2">
+              <span class="h-1.5 w-1.5 rounded-full bg-neon-blue"></span>
+              Безопасные составы
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="h-1.5 w-1.5 rounded-full bg-neon-orange"></span>
+              Гарантия качества
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="h-1.5 w-1.5 rounded-full bg-slate-400"></span>
+              Видеоотчёт по работе
+            </div>
+          </div>
+        </div>
+
+        <div class="relative w-full max-w-md self-stretch lg:max-w-sm">
+          <div class="absolute -inset-1 rounded-3xl bg-gradient-to-br from-neon-blue/60 via-slate-700/40 to-neon-orange/60 opacity-70 blur-2xl"></div>
+          <div class="relative h-full rounded-3xl border border-white/10 bg-black/70 p-6 shadow-2xl backdrop-blur-strong">
+            <h2 class="mb-4 text-sm font-semibold uppercase tracking-[0.18em] text-slate-400">Быстрая запись</h2>
+            <p class="mb-6 text-sm text-slate-200">Оставьте заявку, и мы перезвоним в течение 10 минут для подтверждения удобного времени.</p>
+
+            <form class="space-y-4" onsubmit="event.preventDefault(); alert('Спасибо! Мы свяжемся с вами для подтверждения записи.');">
+              <div>
+                <label class="mb-1 block text-xs font-medium text-slate-300">Имя</label>
+                <input type="text" required placeholder="Как к вам обращаться" class="w-full rounded-xl border border-white/10 bg-black/60 px-3 py-2 text-sm text-slate-100 placeholder:text-slate-500 outline-none transition focus:border-neon-blue focus:ring-1 focus:ring-neon-blue" />
+              </div>
+              <div>
+                <label class="mb-1 block text-xs font-medium text-slate-300">Телефон</label>
+                <input type="tel" required placeholder="+7 ___ ___‑__‑__" class="w-full rounded-xl border border-white/10 bg-black/60 px-3 py-2 text-sm text-slate-100 placeholder:text-slate-500 outline-none transition focus:border-neon-blue focus:ring-1 focus:ring-neon-blue" />
+              </div>
+              <div>
+                <label class="mb-1 block text-xs font-medium text-slate-300">Услуга</label>
+                <select class="w-full rounded-xl border border-white/10 bg-black/60 px-3 py-2 text-sm text-slate-100 outline-none transition focus:border-neon-blue focus:ring-1 focus:ring-neon-blue">
+                  <option>Мойка кузова</option>
+                  <option>Полировка кузова</option>
+                  <option>Тонировка стекол</option>
+                  <option>Химчистка салона</option>
+                  <option>Комплексный детейлинг</option>
+                </select>
+              </div>
+              <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                <div>
+                  <label class="mb-1 block text-xs font-medium text-slate-300">Желаемая дата</label>
+                  <input type="date" class="w-full rounded-xl border border-white/10 bg-black/60 px-3 py-2 text-sm text-slate-100 outline-none transition focus:border-neon-blue focus:ring-1 focus:ring-neon-blue" />
+                </div>
+                <div>
+                  <label class="mb-1 block text-xs font-medium text-slate-300">Желаемое время</label>
+                  <input type="time" class="w-full rounded-xl border border-white/10 bg-black/60 px-3 py-2 text-sm text-slate-100 outline-none transition focus:border-neon-blue focus:ring-1 focus:ring-neon-blue" />
+                </div>
+              </div>
+              <button type="submit" class="mt-2 flex w-full items-center justify-center gap-2 rounded-full bg-neon-orange px-4 py-2.5 text-sm font-semibold text-black shadow-neon-orange transition hover:bg-neon-orange/90">
+                Оставить заявку
+              </button>
+              <p class="text-[11px] leading-snug text-slate-500">
+                Нажимая кнопку, вы соглашаетесь на обработку персональных данных.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="border-t border-white/5 bg-black/50">
+      <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
+        <div class="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Услуги студии</h2>
+            <p class="mt-2 max-w-xl text-sm text-slate-300">
+              Подберите оптимальный вариант для вашего автомобиля — от быстрой мойки до полного комплексного детейлинга.
+            </p>
+          </div>
+          <div class="flex gap-3 text-xs text-slate-400">
+            <div class="flex items-center gap-1.5">
+              <span class="h-1.5 w-1.5 rounded-full bg-neon-blue"></span>
+              Фиксированные цены
+            </div>
+            <div class="flex items-center gap-1.5">
+              <span class="h-1.5 w-1.5 rounded-full bg-neon-orange"></span>
+              Только проверенные составы
+            </div>
+          </div>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+          <!-- Мойка -->
+          <article class="group flex flex-col rounded-2xl border border-white/10 bg-gradient-to-b from-slate-900/80 to-black/80 p-5 shadow-lg transition hover:-translate-y-1 hover:border-neon-blue/60 hover:shadow-neon-blue">
+            <div class="mb-3 flex items-center justify-between">
+              <h3 class="text-sm font-semibold text-white">Мойка кузова</h3>
+              <span class="rounded-full bg-slate-900/80 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-neon-blue">
+                Express
+              </span>
+            </div>
+            <p class="mb-4 text-xs text-slate-300">
+              Двухфазная контактная мойка с бережной сушкой и обработкой резины. Без разводов и голограмм.
+            </p>
+            <div class="mt-auto flex items-end justify-between">
+              <div>
+                <div class="text-[11px] text-slate-400">Цена от</div>
+                <div class="text-lg font-semibold text-white">1 200 ₽</div>
+              </div>
+              <button onclick="document.getElementById('booking-service').value='Мойка кузова'; document.getElementById('booking').scrollIntoView({behavior:'smooth'});" class="text-xs font-semibold text-neon-blue underline-offset-4 hover:underline">
+                Записаться
+              </button>
+            </div>
+          </article>
+
+          <!-- Полировка -->
+          <article class="group flex flex-col rounded-2xl border border-white/10 bg-gradient-to-b from-slate-900/80 to-black/80 p-5 shadow-lg transition hover:-translate-y-1 hover:border-neon-orange/60 hover:shadow-neon-orange">
+            <div class="mb-3 flex items-center justify-between">
+              <h3 class="text-sm font-semibold text-white">Полировка кузова</h3>
+              <span class="rounded-full bg-slate-900/80 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-neon-orange">
+                Gloss+
+              </span>
+            </div>
+            <p class="mb-4 text-xs text-slate-300">
+              Многоэтапная полировка с удалением мелких царапин и приданием глубокого «мокрого» блеска.
+            </p>
+            <div class="mt-auto flex items-end justify-between">
+              <div>
+                <div class="text-[11px] text-slate-400">Цена от</div>
+                <div class="text-lg font-semibold text-white">12 000 ₽</div>
+              </div>
+              <button onclick="document.getElementById('booking-service').value='Полировка кузова'; document.getElementById('booking').scrollIntoView({behavior:'smooth'});" class="text-xs font-semibold text-neon-orange underline-offset-4 hover:underline">
+                Записаться
+              </button>
+            </div>
+          </article>
+
+          <!-- Тонировка -->
+          <article class="group flex flex-col rounded-2xl border border-white/10 bg-gradient-to-b from-slate-900/80 to-black/80 p-5 shadow-lg transition hover:-translate-y-1 hover:border-neon-blue/60 hover:shadow-neon-blue">
+            <div class="mb-3 flex items-center justify-between">
+              <h3 class="text-sm font-semibold text-white">Тонировка стекол</h3>
+              <span class="rounded-full bg-slate-900/80 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-neon-blue">
+                Premium
+              </span>
+            </div>
+            <p class="mb-4 text-xs text-slate-300">
+              Профессиональная установка плёнок с защитой от УФ и тепла. Без пузырей и зазоров.
+            </p>
+            <div class="mt-auto flex items-end justify-between">
+              <div>
+                <div class="text-[11px] text-slate-400">Цена от</div>
+                <div class="text-lg font-semibold text-white">7 500 ₽</div>
+              </div>
+              <button onclick="document.getElementById('booking-service').value='Тонировка стекол'; document.getElementById('booking').scrollIntoView({behavior:'smooth'});" class="text-xs font-semibold text-neon-blue underline-offset-4 hover:underline">
+                Записаться
+              </button>
+            </div>
+          </article>
+
+          <!-- Химчистка -->
+          <article class="group flex flex-col rounded-2xl border border-white/10 bg-gradient-to-b from-slate-900/80 to-black/80 p-5 shadow-lg transition hover:-translate-y-1 hover:border-neon-orange/60 hover:shadow-neon-orange">
+            <div class="mb-3 flex items-center justify-between">
+              <h3 class="text-sm font-semibold text-white">Химчистка салона</h3>
+              <span class="rounded-full bg-slate-900/80 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-neon-orange">
+                Deep Clean
+              </span>
+            </div>
+            <p class="mb-4 text-xs text-slate-300">
+              Глубокая очистка тканей, кожи и пластика с удалением запахов, пятен и аллергенов.
+            </p>
+            <div class="mt-auto flex items-end justify-between">
+              <div>
+                <div class="text-[11px] text-slate-400">Цена от</div>
+                <div class="text-lg font-semibold text-white">8 000 ₽</div>
+              </div>
+              <button onclick="document.getElementById('booking-service').value='Химчистка салона'; document.getElementById('booking').scrollIntoView({behavior:'smooth'});" class="text-xs font-semibold text-neon-orange underline-offset-4 hover:underline">
+                Записаться
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking form block -->
+    <section id="booking" class="border-t border-white/5 bg-gradient-to-br from-black via-slate-950 to-black">
+      <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
+        <div class="grid gap-10 lg:grid-cols-[1.1fr,1fr] lg:items-center">
+          <div>
+            <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Онлайн‑запись в студию</h2>
+            <p class="mt-3 max-w-xl text-sm text-slate-300">
+              Укажите ваши контактные данные и желаемую услугу. Мы свяжемся с вами для уточнения деталей и подберём удобное время.
+            </p>
+            <dl class="mt-6 grid gap-4 text-sm text-slate-200 sm:grid-cols-2">
+              <div class="flex items-start gap-3">
+                <span class="mt-1 inline-flex h-6 w-6 items-center justify-center rounded-full bg-neon-blue/20 text-xs text-neon-blue">24/7</span>
+                <div>
+                  <dt class="font-medium">Онлайн-заявки</dt>
+                  <dd class="text-xs text-slate-400">Оставляйте запрос в любое время — перезвоним в рабочие часы.</dd>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="mt-1 inline-flex h-6 w-6 items-center justify-center rounded-full bg-neon-orange/20 text-xs text-neon-orange">5★</span>
+                <div>
+                  <dt class="font-medium">Удовлетворённость клиентов</dt>
+                  <dd class="text-xs text-slate-400">Работаем по стандартам премиальных детейлинг‑центров.</dd>
+                </div>
+              </div>
+            </dl>
+          </div>
+
+          <div class="relative">
+            <div class="absolute -inset-1 rounded-3xl bg-gradient-to-tr from-neon-blue/40 via-slate-700/30 to-neon-orange/40 opacity-80 blur-2xl"></div>
+            <div class="relative rounded-3xl border border-white/10 bg-black/80 p-6 shadow-2xl backdrop-blur-strong">
+              <form class="space-y-4" onsubmit="event.preventDefault(); alert('Заявка отправлена! Мы свяжемся с вами в ближайшее время.');">
+                <div>
+                  <label class="mb-1 block text-xs font-medium text-slate-300">Имя</label>
+                  <input type="text" required placeholder="Ваше имя" class="w-full rounded-xl border border-white/10 bg-black/60 px-3 py-2 text-sm text-slate-100 placeholder:text-slate-500 outline-none transition focus:border-neon-blue focus:ring-1 focus:ring-neon-blue" />
+                </div>
+                <div>
+                  <label class="mb-1 block text-xs font-medium text-slate-300">Телефон</label>
+                  <input type="tel" required placeholder="+7 ___ ___‑__‑__" class="w-full rounded-xl border border-white/10 bg-black/60 px-3 py-2 text-sm text-slate-100 placeholder:text-slate-500 outline-none transition focus:border-neon-blue focus:ring-1 focus:ring-neon-blue" />
+                </div>
+                <div>
+                  <label class="mb-1 block text-xs font-medium text-slate-300">Выберите услугу</label>
+                  <select id="booking-service" class="w-full rounded-xl border border-white/10 bg-black/60 px-3 py-2 text-sm text-slate-100 outline-none transition focus:border-neon-blue focus:ring-1 focus:ring-neon-blue">
+                    <option>Мойка кузова</option>
+                    <option>Полировка кузова</option>
+                    <option>Тонировка стекол</option>
+                    <option>Химчистка салона</option>
+                    <option>Комплексный детейлинг</option>
+                  </select>
+                </div>
+                <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                  <div>
+                    <label class="mb-1 block text-xs font-medium text-slate-300">Желаемая дата</label>
+                    <input type="date" class="w-full rounded-xl border border-white/10 bg-black/60 px-3 py-2 text-sm text-slate-100 outline-none transition focus:border-neon-blue focus:ring-1 focus:ring-neon-blue" />
+                  </div>
+                  <div>
+                    <label class="mb-1 block text-xs font-medium text-slate-300">Желаемое время</label>
+                    <input type="time" class="w-full rounded-xl border border-white/10 bg-black/60 px-3 py-2 text-sm text-slate-100 outline-none transition focus:border-neon-blue focus:ring-1 focus:ring-neon-blue" />
+                  </div>
+                </div>
+                <div>
+                  <label class="mb-1 block text-xs font-medium text-slate-300">Комментарий (необязательно)</label>
+                  <textarea rows="3" placeholder="Марка и модель авто, дополнительные пожелания" class="w-full rounded-xl border border-white/10 bg-black/60 px-3 py-2 text-sm text-slate-100 placeholder:text-slate-500 outline-none transition focus:border-neon-blue focus:ring-1 focus:ring-neon-blue"></textarea>
+                </div>
+                <button type="submit" class="flex w-full items-center justify-center gap-2 rounded-full bg-neon-blue px-4 py-2.5 text-sm font-semibold text-white shadow-neon-blue transition hover:bg-neon-blue/90 hover:shadow-neon-orange">
+                  Записаться в студию
+                </button>
+                <p class="text-[11px] leading-snug text-slate-500">
+                  Мы никогда не передаём ваши данные третьим лицам. Звонок или сообщение будет только от менеджера студии.
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/5 bg-black/90">
+    <div class="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-8">
+      <div class="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+        <div class="space-y-2 text-sm">
+          <div class="font-semibold text-slate-100">Vasiliy Company</div>
+          <div class="text-xs text-slate-400">г. Йошкар-Ола, ул. Примерная, 10с2 (территория техцентра)</div>
+          <a href="tel:+79991234567" class="block text-xs text-slate-300 hover:text-neon-blue transition">+7 (999) 123‑45‑67</a>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-4 text-sm">
+          <a href="https://t.me/yourdetailing" target="_blank" class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-slate-900/80 px-3 py-1.5 text-xs text-slate-100 transition hover:border-neon-blue/60 hover:text-neon-blue">
+            <span class="text-base">✈️</span>
+            Telegram
+          </a>
+          <a href="https://wa.me/79991234567" target="_blank" class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-slate-900/80 px-3 py-1.5 text-xs text-slate-100 transition hover:border-neon-orange/60 hover:text-neon-orange">
+            <span class="text-base">💬</span>
+            WhatsApp
+          </a>
+          <div class="flex gap-2 text-lg text-slate-400">
+            <a href="#" class="transition hover:text-neon-blue" aria-label="Instagram">◎</a>
+            <a href="#" class="transition hover:text-neon-blue" aria-label="VK">VK</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-6 flex flex-col-reverse items-center justify-between gap-3 border-t border-white/5 pt-4 text-[11px] text-slate-500 sm:flex-row">
+        <p>© <span id="year"></span> Vasiliy Company. Все права защищены.</p>
+        <div class="flex gap-3">
+          <a href="#top" class="hover:text-neon-blue">Наверх</a>
+          <span class="hidden sm:inline text-slate-600">•</span>
+          <button onclick="alert('Здесь может быть ссылка на политику конфиденциальности.');" class="hover:text-neon-blue">
+            Политика конфиденциальности
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Текущий год в подвале
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
