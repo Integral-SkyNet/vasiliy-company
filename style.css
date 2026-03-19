@@ -1,0 +1,20 @@
+@import 'https://cdn.tailwindcss.com'; 
+
+html {
+  scroll-behavior: smooth;
+}
+
+.backdrop-blur-strong {
+  backdrop-filter: blur(18px);
+}
+
+:root {
+  --neon-blue: #3b82f6;
+  --neon-orange: #f97316;
+  --graphite: #050816;
+  
+  --neon-blue-shadow: 0 0 25px rgba(59, 130, 246, 0.6);
+  --neon-orange-shadow: 0 0 25px rgba(249, 115, 22, 0.6);
+  
+  --hero-car-image: url('https://images.pexels.com/photos/1545743/pexels-photo-1545743.jpeg?auto=compress&cs=tinysrgb&w=1600');
+}
